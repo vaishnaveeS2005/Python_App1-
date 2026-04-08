@@ -1,0 +1,7 @@
+2026-04-08 22:06:40,914 DEBUG - Starting WinSW in the service mode
+2026-04-08 22:06:40,946 INFO  - Starting C:\Users\Welcome\Desktop\Java_Agile\\bin\java.exe -Xrs -Xmx256m -Dhudson.lifecycle=hudson.lifecycle.WindowsServiceLifecycle -jar "C:\Users\Welcome\Desktop\Agile\jenkins.war" --httpPort=8080 --webroot="C:\ProgramData\Jenkins\war"
+2026-04-08 22:06:40,956 INFO  - Extension loaded: killOnStartup
+2026-04-08 22:06:40,961 WARN  - The requested PID file 'C:\ProgramData\Jenkins\jenkins.pid' does not exist. The runaway process won't be checked
+2026-04-08 22:06:40,982 INFO  - Started process 7708
+2026-04-08 22:06:40,988 DEBUG - Forwarding logs of the process System.Diagnostics.Process (java) to winsw.SizeBasedRollingLogAppender
+2026-04-08 22:06:40,991 INFO  - Recording PID of the started process:7708. PID file destination is C:\ProgramData\Jenkins\jenkins.pid
